@@ -1,0 +1,5 @@
+{
+  "name": "HawkTruth AI™ Agent",
+  "description": "An AI-powered agent to verify LLM responses by detecting hallucinations, verifying sources, analyzing bias, and computing a TruthScore™.",
+  "requestFramePermissions": []
+}
